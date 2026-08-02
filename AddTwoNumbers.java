@@ -13,10 +13,12 @@ public class AddTwoNumbers {
         int sum = num1 + num2;
         int sub = num1-num2;
         int multiply= num1*num2;
+        int divide = num2/num1;
 
         System.out.println("Sum = " + sum);
         System.out.println("Sub= "+sub);
         System.out.println("Multiplication= "+multiply);
+        System.out.println("Division= "+divide);
 
         sc.close();
     }
